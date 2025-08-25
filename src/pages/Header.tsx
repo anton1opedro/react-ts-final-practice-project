@@ -1,7 +1,7 @@
-import {NavLink, Outlet} from "react-router-dom";
-import {useState} from "react";
+import { NavLink, Outlet } from "react-router-dom";
+import { useState } from "react";
 import UpcomingSessions from "../components/UpcomingSessions.tsx";
-import {Button} from "../components/Button.tsx";
+import { Button } from "../components/Button.tsx";
 import SessionsContextProvider from "../store/sessions-context.tsx";
 
 function HeaderComponent() {

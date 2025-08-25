@@ -1,8 +1,8 @@
-import {FormEvent, useEffect, useRef} from "react";
-import {useSessionsContext} from "../store/sessions-context.tsx";
-import {Button} from "./Button.tsx";
-import {Session} from "../sessions/types.ts";
-import {Modal, ModalHandle} from "./Modal.tsx";
+import { FormEvent, useEffect, useRef } from "react";
+import { useSessionsContext } from "../store/sessions-context.tsx";
+import { Button } from "./Button.tsx";
+import { Session } from "../sessions/types.ts";
+import { Modal, ModalHandle } from "./Modal.tsx";
 
 type BookSessionProps = {
   session: Session;

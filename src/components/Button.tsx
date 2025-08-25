@@ -1,5 +1,5 @@
-import type {ComponentPropsWithoutRef, ReactNode} from "react";
-import {Link, type LinkProps} from "react-router-dom";
+import type { ComponentPropsWithoutRef, ReactNode } from "react";
+import { Link, type LinkProps } from "react-router-dom";
 
 type BaseProps = {
   children: ReactNode;

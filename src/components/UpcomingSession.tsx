@@ -1,5 +1,5 @@
-import {Session} from "../sessions/types.ts";
-import {Button} from "./Button.tsx";
+import { Session } from "../sessions/types.ts";
+import { Button } from "./Button.tsx";
 
 type UpcomingSessionProps = {
   session: Session;

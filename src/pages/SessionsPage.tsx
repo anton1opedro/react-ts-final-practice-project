@@ -1,5 +1,5 @@
-import {SessionList} from "../components/SessionList.tsx";
-import {SESSIONS} from "../dummy-sessions.ts";
+import { SessionList } from "../components/SessionList.tsx";
+import { SESSIONS } from "../dummy-sessions.ts";
 
 function SessionsPage() {
   return (

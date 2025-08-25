@@ -1,5 +1,5 @@
-import {forwardRef, ReactNode, useImperativeHandle, useRef} from "react";
-import {createPortal} from "react-dom";
+import { forwardRef, ReactNode, useImperativeHandle, useRef } from "react";
+import { createPortal } from "react-dom";
 
 export type ModalHandle = {
   open: () => void;

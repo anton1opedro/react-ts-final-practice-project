@@ -1,5 +1,5 @@
-import {Session} from "../sessions/types";
-import {Button} from "./Button.tsx";
+import { Session } from "../sessions/types";
+import { Button } from "./Button.tsx";
 
 type SessionItemProps = {
   session: Session;

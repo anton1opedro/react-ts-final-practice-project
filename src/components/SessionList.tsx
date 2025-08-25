@@ -1,5 +1,5 @@
-import {SessionItem} from "./SessionItem.tsx";
-import {Session} from "../sessions/types.ts";
+import { SessionItem } from "./SessionItem.tsx";
+import { Session } from "../sessions/types.ts";
 
 type SessionListProps = {
   sessions: Session[];

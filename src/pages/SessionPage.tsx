@@ -1,8 +1,8 @@
-import {useParams} from "react-router-dom";
-import {SESSIONS} from "../dummy-sessions.ts";
-import {useState} from "react";
-import {Button} from "../components/Button.tsx";
-import {BookSession} from "../components/BookSession.tsx";
+import { useParams } from "react-router-dom";
+import { SESSIONS } from "../dummy-sessions.ts";
+import { useState } from "react";
+import { Button } from "../components/Button.tsx";
+import { BookSession } from "../components/BookSession.tsx";
 
 function SessionPage() {
   const params = useParams();

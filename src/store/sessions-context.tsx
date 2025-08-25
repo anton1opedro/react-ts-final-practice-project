@@ -1,5 +1,5 @@
-import {createContext, type ReactNode, useContext, useReducer} from "react";
-import {Session} from "../sessions/types.ts";
+import { createContext, type ReactNode, useContext, useReducer } from "react";
+import { Session } from "../sessions/types.ts";
 
 type SessionState = {
   upcomingSessions: Session[];

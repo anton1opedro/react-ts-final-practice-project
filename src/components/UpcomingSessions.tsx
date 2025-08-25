@@ -1,8 +1,8 @@
-import {useEffect, useRef} from "react";
-import {Modal, ModalHandle} from "./Modal.tsx";
-import {useSessionsContext} from "../store/sessions-context.tsx";
-import {UpcomingSession} from "./UpcomingSession.tsx";
-import {Button} from "./Button.tsx";
+import { useEffect, useRef } from "react";
+import { Modal, ModalHandle } from "./Modal.tsx";
+import { useSessionsContext } from "../store/sessions-context.tsx";
+import { UpcomingSession } from "./UpcomingSession.tsx";
+import { Button } from "./Button.tsx";
 
 type UpcomingSessionsProps = {
   onClose: () => void;
